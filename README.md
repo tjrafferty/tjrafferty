@@ -12,7 +12,7 @@ I get legacy Grails apps onto a supported stack without a rewrite, and I build S
 - Built an AI content engine behind a ~2M-page clinical-trials site: OpenAI with rate limiting, the Batch API, AI-output validation and human review queues.
 - Claude Code has been my standard workflow on every active project since September 2025. AI-assisted, human-reviewed: a coverage-gated AI test loop I built added ~3,650 tests in 8 days and caught 19 real bugs.
 
-Grails 6 reached end of life in October 2025. If your app is on Grails 2, 3, 4, 5 or 6, start with a $2,000 fixed-price upgrade assessment: **[richsoftware.co](https://richsoftware.co)**.
+Grails 6 reached end of life in October 2025. If your app is on Grails 2, 3, 4, 5, 6 or 7 start with a $2,000 fixed-price upgrade assessment: **[richsoftware.co](https://richsoftware.co)**.
 
 Most of my work lives in private product and client repositories. In public, I've had upstream contributions merged into the [spud-blog](https://github.com/spud-grails/spud-blog) Grails plugin.
 
