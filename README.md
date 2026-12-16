@@ -10,7 +10,7 @@ I get legacy Grails apps onto a supported stack without a rewrite, and I build S
 - Scripted and rehearsed the go-live data migration on a restored copy of the production database: one pass, about 17 minutes, zero schema failures, and every predicted count matched.
 - Helped build the early Morpheus platform (Grails), later acquired by Hewlett Packard Enterprise.
 - Technical lead on a GIS-heavy Grails platform that's live in production: UTM/MGRS coordinates, KML layers and Google Maps Platform.
-- APIs and integrations: designed and built a serverless developer API (AWS SAM, API Gateway + Lambda, an OpenAPI contract and scoped keys), and integrated OpenAI, Stripe webhooks and ClinicalTrials.gov data into my products.
+- APIs and integrations: built a serverless developer API (AWS SAM, API Gateway + Lambda, an OpenAPI contract and scoped keys) that's live for a location-services client and its partners, with a custom Claude connector so it can be used in Claude chats. Also owned a serverless link-shortener API at Jukin Media, and integrated OpenAI, Stripe webhooks and ClinicalTrials.gov data into my products.
 - Built an AI content engine behind a ~2M-page clinical-trials site: OpenAI with rate limiting, the Batch API, AI-output validation and human review queues.
 - Claude Code has been my standard workflow on every active project since September 2025. AI-assisted, human-reviewed: a coverage-gated AI test loop I built added ~3,650 tests in 8 days and caught 19 real bugs.
 
