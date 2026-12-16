@@ -4,7 +4,8 @@
 
 I get legacy Grails apps onto a supported stack without a rewrite, and I build SaaS end to end with Stripe, AWS and AI.
 
-- Working in Grails since 1.3 (2012), with production code on every major version from 2 through 6.
+- Working in Grails since 1.3 (2012), with production code on every major version from 2 through 6. I upgrade apps from any version, 2 → 8.
+- Been through Grails 2 → 3, the hardest step, on three applications.
 - Most recent upgrade work: two large Grails 2.5.6 applications taken to 6.2.3 and Java 17, one of them a major version at a time. Both are now in final pre-launch testing.
 - Scripted and rehearsed the go-live data migration on a restored copy of the production database: one pass, about 17 minutes, zero schema failures, and every predicted count matched.
 - Helped build the early Morpheus platform (Grails), later acquired by Hewlett Packard Enterprise.
